@@ -15,8 +15,8 @@ Dieses Projekt erkennt Vögel über eine Webcam (mit YOLO), bestimmt die Vogelar
 
 ### 1. Repository klonen
 ```bash
-git clone <DEINE-REPO-URL>
-cd <DEIN-REPO-ORDNER>
+gh repo clone HMFyre/KI-Rangers
+cd KI-Rangers
 
 2. Virtuelle Umgebung erstellen und aktivieren
 

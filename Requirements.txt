@@ -1,0 +1,6 @@
+opencv-python
+pyserial
+torch
+pillow
+transformers
+ultralytics

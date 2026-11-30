@@ -1,3 +1,20 @@
+# Virtuelle Umgebungen & Python-Caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Große Modell-Gewichte / lokale Downloads
+*.pt
+*.pth
+*.safetensors
+runs/
+
+# IDE & Systemdateien
+.vscode/
+.idea/
+.DS_Store
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
